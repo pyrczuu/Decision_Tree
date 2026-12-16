@@ -22,7 +22,7 @@ def print_tree(node, indent=0):
 
 
 def main():
-    path = Path("data/gielda.txt")
+    path = Path("data/car.data")
     data = load_data(path)
     tree = build_tree(data, set(range(len(data[0]) - 1)))
 
